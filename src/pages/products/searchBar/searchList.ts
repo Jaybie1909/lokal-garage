@@ -1,45 +1,33 @@
 const brandList = [
   "BMW",
-  "Ducati",
-  "KTM",
+  "Subaru",
+  "Toyota",
   "Honda",
-  "Yamaha",
+  "Ford",
   "Suzuki",
-  "Kawasaki",
+  "Mitsubishi",
 ];
 
 const versionList = [
-  { brand: "BMW", version: "GSA" },
-  { brand: "BMW", version: "GS" },
-  { brand: "BMW", version: "S1000RR" },
-  { brand: "BMW", version: "R9T" },
-  { brand: "Ducati", version: "Diavel" },
-  { brand: "Ducati", version: "Multistrada" },
-  { brand: "Ducati", version: "DesertX" },
-  { brand: "Ducati", version: "Monster" },
-  { brand: "KTM", version: "Duke" },
-  { brand: "KTM", version: "EXC-F" },
-  { brand: "KTM", version: "RC" },
-  { brand: "KTM", version: "Super Duke" },
-  { brand: "Honda", version: "X-ADV" },
-  { brand: "Honda", version: "500x" },
-  { brand: "Honda", version: "650R" },
-  { brand: "Honda", version: "Africa-Twin" },
-  { brand: "Yamaha", version: "Tracer" },
-  { brand: "Yamaha", version: "Tenere" },
-  { brand: "Yamaha", version: "MT" },
-  { brand: "Yamaha", version: "Super Tenere" },
-  { brand: "Suzuki", version: "V-Strom" },
-  { brand: "Suzuki", version: "GSX" },
-  { brand: "Suzuki", version: "Burgman" },
-  { brand: "Suzuki", version: "HAYABUSA" },
-  { brand: "Kawasaki", version: "Ninja" },
-  { brand: "Kawasaki", version: "Vulcan" },
-  { brand: "Kawasaki", version: "Versys" },
-  { brand: "Kawasaki", version: "KLR" },
+  { brand: "Subaru", version: "BRZ" },
+  { brand: "Toyota", version: "Fortuner" },
+  { brand: "Ford", version: "Titanium" },
+  { brand: "Honda", version: "PCX ABS" },
+  { brand: "Honda", version: "PCX CBS" },
+  { brand: "Yamaha", version: "NMAX" },
+  { brand: "Yamaha", version: "Aerox V2" },
+  { brand: "Honda", version: "Click V3" },
+  { brand: "Honda", version: "Click V4" },
+  { brand: "Geely", version: "Coolray" },
+  { brand: "Mitsubishi", version: "Strada GLS" },
+  { brand: "BMW", version: "X-5" },
+  { brand: "BMW", version: "X-3" },
+  
 ];
 
 const year = [
+  "2025",
+  "2024",
   "2023",
   "2022",
   "2021",
@@ -51,6 +39,6 @@ const year = [
   "2015",
 ];
 
-const typeOfBike = ["Touring", "Sport", "Naked", "Classic", "Cafe", "Cruiser"];
+const typeOfBike = ["Scooter", "Sport", "SUV", "Pickup", "Minibus", "Sedan"];
 
 export { brandList, versionList, year, typeOfBike };
